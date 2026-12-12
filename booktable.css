@@ -1,0 +1,122 @@
+ body {
+     background-color: #fdf2e3;
+     /* Light cream background */
+     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+     display: flex;
+     justify-content: center;
+     padding: 40px 20px;
+     margin: 0;
+     color: #333;
+ }
+
+ .container {
+     background-color: #fdecd3;
+     /* Slightly darker cream for the form area */
+     width: 100%;
+     max-width: 600px;
+     padding: 40px;
+     border-radius: 8px;
+     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+ }
+
+ /* Logo and Header */
+ .header {
+     text-align: center;
+     margin-bottom: 30px;
+ }
+
+ .logo-placeholder {
+     font-weight: bold;
+     border: 2px solid #333;
+     display: inline-block;
+     padding: 10px 20px;
+     border-radius: 10px;
+     margin-bottom: 10px;
+     position: relative;
+     font-size: 20px;
+ }
+
+ .logo-placeholder::after {
+     content: "Pasta & Pizza";
+     display: block;
+     font-size: 0.7em;
+     letter-spacing: 2px;
+ }
+
+ h1 {
+     color: #2c3e50;
+     font-size: 28px;
+     margin-top: 10px;
+ }
+
+ hr {
+     border: 0;
+     border-top: 1px solid #c9b7a2;
+     margin: 30px 0;
+ }
+
+ /* Form Layout */
+ .form-group {
+     margin-bottom: 20px;
+ }
+
+ label {
+     display: block;
+     font-weight: 600;
+     margin-bottom: 8px;
+ }
+
+ .name-row {
+     display: flex;
+     gap: 15px;
+ }
+
+ .name-row div {
+     flex: 1;
+ }
+
+ input,
+ select,
+ textarea {
+     width: 100%;
+     padding: 12px;
+     border: 1px solid #ccc;
+     border-radius: 4px;
+     box-sizing: border-box;
+     font-size: 14px;
+     background-color: #fff;
+ }
+
+ .sub-label {
+     font-size: 11px;
+     color: #777;
+     margin-top: 4px;
+ }
+
+ textarea {
+     height: 120px;
+     resize: vertical;
+ }
+
+ /* Button */
+ .btn-container {
+     text-align: center;
+     margin-top: 30px;
+ }
+
+ .reserve-btn {
+     background: linear-gradient(to bottom, #444, #000);
+     color: white;
+     padding: 12px 60px;
+     border: none;
+     border-radius: 5px;
+     font-size: 16px;
+     cursor: pointer;
+     transition: opacity 0.3s;
+ }
+
+ .reserve-btn:hover {
+     opacity: 0.9;
+ }
+
+ 

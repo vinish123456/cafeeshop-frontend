@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cafee - Sign In</title>
+    <link rel="stylesheet" href="signin.css">
+</head>
+
+<body>
+
+    <div class="main">
+
+        <!-- LOGO -->
+        <div class="logo">
+            <span class="logo-icon">☕</span>
+            <span>Cafee</span>
+        </div>
+
+        <div class="content">
+
+            <!-- LEFT SIDE -->
+            <div class="left-content">
+
+                <div class="tag">☕ YOUR DAILY COFFEE MOMENT</div>
+
+                <h1>
+                    Good Coffee,<br>
+                    <span>Good Mood.</span>
+                </h1>
+
+                <p>
+                    Every cup tells a story.<br>
+                    Start your beautiful day with
+                    the perfect taste of coffee.
+                </p>
+
+                <div class="left-line"></div>
+
+                <div class="coffee-info">
+                    <div class="info-icon">☕</div>
+                    <div>
+                        <h3>Freshly Brewed</h3>
+                        <small>Made fresh, served with love.</small>
+                    </div>
+                </div>
+
+                <div class="coffee-info">
+                    <div class="info-icon">🤎</div>
+                    <div>
+                        <h3>Premium Experience</h3>
+                        <small>Enjoy every sip of happiness.</small>
+                    </div>
+                </div>
+
+                <div class="left-bottom">
+                    FRESH COFFEE. HAPPY MOMENTS.
+                </div>
+
+            </div>
+
+            <!-- CENTER SIGN IN FORM -->
+            <div class="login-card">
+
+                <div class="card-icon">☕</div>
+
+                <h2>Welcome Back!</h2>
+
+                <p class="subtitle">
+                    We're happy to see you again
+                </p>
+
+                <form id="loginForm">
+
+                    <label>Email Address</label>
+
+                    <div class="input-box">
+                        <span>👤</span>
+                        <input type="email" id="email" placeholder="Enter your email" required>
+                    </div>
+
+                    <label>Password</label>
+
+                    <div class="input-box">
+                        <span>🔒</span>
+                        <input type="password" id="password" placeholder="Enter your password" required>
+                    </div>
+
+                    <div class="options">
+
+                        <label class="remember">
+                            <input type="checkbox">
+                            Remember Me
+                        </label>
+
+                        <a href="#">Forgot Password?</a>
+
+                    </div>
+
+                    <button type="submit">
+                        Sign In Now →
+                    </button>
+
+                </form>
+
+                <div class="divider">
+                    <span>OR</span>
+                </div>
+
+                <p class="signup">
+                    Don't have an account?
+                    <a href="sign-up.html">Create Account</a>
+                </p>
+
+            </div>
+
+            <!-- RIGHT SIDE -->
+            <div class="right-content">
+
+                <div class="right-coffee">☕</div>
+
+                <h2>
+                    A Little Coffee,<br>
+                    <span>A Lot of Happiness!</span>
+                </h2>
+
+                <p>
+                    Take a break, relax and enjoy
+                    your favourite coffee.
+                    Good moments begin here.
+                </p>
+
+                <div class="quote">
+                    <span>❝</span>
+                    Coffee is always a good idea.
+                </div>
+
+                <div class="right-bottom">
+                    <span>✦</span> BREWED WITH LOVE
+                    <span>✦</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- LOGIN SUCCESS MESSAGE -->
+    <script>
+
+        document.getElementById("loginForm").addEventListener("submit", function (e) {
+
+            e.preventDefault();
+
+            alert("Login Successful! ☕ Welcome to Cafee.");
+
+            window.location.href = "homepage.html";
+
+        });
+
+    </script>
+
+</body>
+
+</html>

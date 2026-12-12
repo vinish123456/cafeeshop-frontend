@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant Reservation Form</title>
+    <link rel="stylesheet" href="booktable.css">
+       
+</head>
+
+<body>
+
+    <div class="container">
+        <div class="header">
+            <div class="logo-placeholder"> Cafee</div>
+            <h1>Reserve Your Table</h1>
+        </div>
+
+        <form>
+            <div class="form-group">
+                <label>Name</label>
+                <div class="name-row">
+                    <div>
+                        <input type="text" id="first-name" required>
+                        <div class="sub-label">First Name</div>
+                    </div>
+                    <div>
+                        <input type="text" id="last-name" required>
+                        <div class="sub-label">Last Name</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" placeholder="example@example.com" required>
+            </div>
+
+            <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" placeholder="(000) 000-0000" required>
+                <div class="sub-label">Please enter a valid phone number.</div>
+            </div>
+
+            <hr>
+
+            <div class="form-group">
+                <label for="guests">Number of guests</label>
+                <select id="guests" required>
+                    <option value="" disabled selected>Please Select</option>
+                    <option value="1">1 Person</option>
+                    <option value="2">2 People</option>
+                    <option value="3">3 People</option>
+                    <option value="4">4 People</option>
+                    <option value="5+">5+ People</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="date">Reservation Date & Time</label>
+                <input type="datetime-local" id="date" required>
+            </div>
+
+            <div class="form-group">
+                <label for="notes">Special Notes</label>
+                <textarea id="notes"></textarea>
+            </div>
+
+            <div class="btn-container">
+                <button type="submit" class="reserve-btn">Reserve</button>
+            </div>
+        </form>
+    </div>
+
+</body>
+
+</html>

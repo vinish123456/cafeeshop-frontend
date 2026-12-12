@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cafee - Create Account</title>
+    <link rel="stylesheet" href="sign-up.css">
+</head>
+
+<body>
+
+    <div class="signup-page">
+
+    <div class="logo">
+        <span class="cup-icon">☕</span>
+        <span class="logo-text">Cafee<span class="dot"></span></span>
+    </div>
+
+
+    <div class="welcome">
+    
+        <div class="welcome-tag">
+            ☕ WELCOME TO CAFEE
+        </div>
+    
+        <h1>
+            Discover the<br>
+            Taste of <span>Perfect Coffee.</span>
+        </h1>
+    
+        <div class="gold-line"></div>
+    
+        <p>
+            Every cup tells a story.
+            Enjoy freshly brewed coffee,
+            made with love and passion.
+        </p>
+    
+        <div class="coffee-features">
+    
+            <div class="feature">
+                <span>☕</span>
+                <div>
+                    <h4>Fresh Coffee</h4>
+                    <small>Every Single Day</small>
+                </div>
+            </div>
+    
+            <div class="feature">
+                <span>🤎</span>
+                <div>
+                    <h4>Premium Taste</h4>
+                    <small>Made With Love</small>
+                </div>
+            </div>
+    
+        </div>
+    
+        <div class="welcome-bottom">
+            YOUR PERFECT COFFEE MOMENT STARTS HERE.
+        </div>
+    
+    </div>
+        <!-- SIGNUP FORM -->
+        <div class="signup-container">
+
+            <h2>Create Account</h2>
+            <p class="subtitle">Let's get started ☕</p>
+
+            <form id="signupForm">
+
+                <div class="input-group">
+                    <span>👤</span>
+                    <input type="text" placeholder="Full Name" required>
+                </div>
+
+                <div class="input-group">
+                    <span>✉</span>
+                    <input type="email" placeholder="Email Address" required>
+                </div>
+
+                <div class="input-group">
+                    <span>☎</span>
+                    <input type="tel" placeholder="Phone Number" required>
+                </div>
+
+                <div class="input-group">
+                    <span>🔒</span>
+                    <input type="password" id="password" placeholder="Password" required>
+                </div>
+
+                <div class="input-group">
+                    <span>🔒</span>
+                    <input type="password" id="confirmPassword" placeholder="Confirm Password" required>
+                </div>
+
+                <button type="submit" class="signup-btn">
+                    Register Now →
+                </button>
+
+            </form>
+
+            <p class="signin">
+                Already have an account?
+                <a href="signin.html">Sign In</a>
+            </p>
+
+        </div>
+
+        <!-- BOTTOM TEXT -->
+        <div class="bottom-text">
+            FRESH COFFEE. HAPPY MOMENTS.
+        </div>
+
+    </div>
+
+    <script>
+
+       
+      
+        document.getElementById("signupForm").addEventListener("submit", function (e) {
+
+            e.preventDefault();
+
+            let password = document.getElementById("password").value;
+            let confirmPassword = document.getElementById("confirmPassword").value;
+
+            if (password !== confirmPassword) {
+
+                alert("Password does not match!");
+
+            } else {
+
+                alert("Registration Successful! Please Sign In.");
+
+                window.location.href = "frontpagesignin.html";
+
+            }
+
+        });
+
+
+
+    </script>
+
+</body>
+
+</html>

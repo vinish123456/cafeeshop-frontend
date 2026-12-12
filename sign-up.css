@@ -1,0 +1,351 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+}
+
+/* MAIN BACKGROUND */
+
+.signup-page {
+    width: 100%;
+    min-height: 100vh;
+    position: relative;
+
+    background:
+            linear-gradient(rgba(20, 10, 5, 0.40),
+                rgba(20, 10, 5, 0.50)),
+            url("https://www.kodekam.com/assets/blog/hero-latte-step.png");
+    
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 40px 5%;
+}
+
+/* LOGO */
+
+.logo {
+    position: absolute;
+    top: 28px;
+    left: 5%;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    z-index: 5;
+}
+
+.cup-icon {
+    font-size: 42px;
+    filter: drop-shadow(0 3px 5px rgba(0, 0, 0, 0.4));
+}
+
+.logo-text {
+    font-family: Georgia, serif;
+    font-size: 36px;
+    font-weight: bold;
+    font-style: italic;
+    color: #ffb04b;
+    letter-spacing: 1px;
+    text-shadow: 2px 3px 5px rgba(0, 0, 0, 0.6);
+}
+
+.dot {
+    color: white;
+}
+
+/* WELCOME TEXT */
+
+.welcome {
+    width: 45%;
+    color: white;
+}
+
+.welcome h1 {
+    font-family: Georgia, serif;
+    font-size: 65px;
+    font-style: italic;
+    line-height: 1.15;
+}
+
+.welcome h1 span {
+    color: #f5a13c;
+}
+
+.welcome p {
+    font-size: 19px;
+    line-height: 1.8;
+    margin-top: 25px;
+    color: #fff1e2;
+}
+
+/* SIGNUP CARD */
+
+.signup-container {
+    width: 43%;
+    max-width: 570px;
+
+    background: rgba(255, 239, 219, 0.97);
+
+    padding: 42px 45px;
+    border-radius: 25px;
+
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.35);
+
+    position: relative;
+    z-index: 2;
+}
+
+.signup-container h2 {
+    font-size: 38px;
+    color: #32190e;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    font-size: 18px;
+    color: #80604a;
+    margin-bottom: 28px;
+}
+
+/* INPUT FIELDS */
+
+.input-group {
+    display: flex;
+    align-items: center;
+
+    background: #fff8ef;
+    border: 1px solid #ead3bb;
+    border-radius: 16px;
+
+    padding: 17px 18px;
+    margin-bottom: 14px;
+
+    transition: 0.3s;
+}
+
+.input-group:focus-within {
+    border-color: #a45d2d;
+    box-shadow: 0 0 10px rgba(164, 93, 45, 0.2);
+}
+
+.input-group span {
+    font-size: 21px;
+    margin-right: 17px;
+}
+
+.input-group input {
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+
+    font-size: 16px;
+    color: #32190e;
+}
+
+.input-group input::placeholder {
+    color: #806c5b;
+}
+
+/* REGISTER BUTTON */
+
+.signup-btn {
+    width: 100%;
+    padding: 18px;
+
+    background: #54280f;
+    color: white;
+
+    border: none;
+    border-radius: 35px;
+
+    font-size: 19px;
+    font-weight: bold;
+    cursor: pointer;
+
+    margin-top: 5px;
+    transition: 0.3s;
+}
+
+.signup-btn:hover {
+    background: #a45d2d;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.2);
+}
+
+/* SIGN IN */
+
+.signin {
+    text-align: center;
+    margin-top: 28px;
+
+    font-size: 15px;
+    color: #75533e;
+}
+
+.signin a {
+    color: #a34e1c;
+    text-decoration: none;
+    font-weight: bold;
+    margin-left: 5px;
+}
+
+.signin a:hover {
+    text-decoration: underline;
+}
+
+/* BOTTOM TEXT */
+
+.bottom-text {
+    position: absolute;
+    bottom: 25px;
+    left: 5%;
+
+    color: #ffdaa5;
+    font-size: 12px;
+    letter-spacing: 4px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 900px) {
+
+    .signup-page {
+        flex-direction: column;
+        justify-content: center;
+        gap: 30px;
+        padding: 100px 20px 65px;
+    }
+
+    .welcome {
+        width: 100%;
+        text-align: center;
+    }
+
+    .welcome h1 {
+        font-size: 42px;
+    }
+
+    .signup-container {
+        width: 100%;
+        max-width: 480px;
+    }
+
+    .bottom-text {
+        display: none;
+    }
+}
+
+@media(max-width: 500px) {
+
+    .logo {
+        font-size: 25px;
+        top: 20px;
+        left: 20px;
+    }
+
+    .signup-container {
+        padding: 28px 22px;
+    }
+
+    .signup-container h2 {
+        font-size: 28px;
+    }
+
+    .welcome h1 {
+        font-size: 35px;
+    }
+
+}
+
+.welcome {
+    width: 46%;
+    color: white;
+    padding-left: 10px;
+}
+
+.welcome-tag {
+    display: inline-block;
+    padding: 10px 18px;
+
+    border: 1px solid #e9a34c;
+    border-radius: 30px;
+
+    color: #ffb75c;
+    font-size: 12px;
+    letter-spacing: 2px;
+
+    margin-bottom: 25px;
+    background: rgba(0, 0, 0, 0.25);
+}
+
+.welcome h1 {
+    font-family: Georgia, serif;
+    font-size: 58px;
+    font-style: italic;
+    line-height: 1.2;
+
+    color: white;
+}
+
+.welcome h1 span {
+    color: #ffad48;
+}
+
+.gold-line {
+    width: 90px;
+    height: 4px;
+    background: #f5a13c;
+    border-radius: 10px;
+    margin: 25px 0;
+}
+
+.welcome p {
+    font-size: 17px;
+    line-height: 1.9;
+    color: #f5e7d7;
+    max-width: 380px;
+}
+
+.coffee-features {
+    display: flex;
+    gap: 30px;
+    margin-top: 35px;
+}
+
+.feature {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.feature span {
+    font-size: 28px;
+}
+
+.feature h4 {
+    font-size: 14px;
+    color: #ffb75c;
+    margin-bottom: 5px;
+}
+
+.feature small {
+    color: #eee0d0;
+    font-size: 11px;
+}
+
+.welcome-bottom {
+    margin-top: 35px;
+    color: #ffbd70;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
